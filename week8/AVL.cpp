@@ -61,7 +61,6 @@ Node* xoayTrai(Node* x) {
 
 Node* them(Node* root, int x) {
 
-    // Buoc 1: Them nhu BST
     if (root == NULL)
         return taoNut(x);
 
